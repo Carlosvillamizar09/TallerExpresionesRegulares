@@ -1,0 +1,72 @@
+[
+  {
+    "nombre": "Carlos Mario",
+    "correo": "carlosp@gmail.com",
+    "ciudad": "Bucaramanga",
+    "equipo_favorito": "FC Barcelona",
+    "fecha_registro": "2024-12-01"
+  },
+  {
+    "nombre": "Juan Pablo",
+    "correo": "juanp@hotmail.com",
+    "ciudad": "Bogota",
+    "equipo_favorito": "Real Madrid",
+    "fecha_registro": "2025-01-10"
+  },
+  {
+    "nombre": "Maria Lopez",
+    "correo": "mlopez@yahoo.com",
+    "ciudad": "Cali",
+    "equipo_favorito": "Liverpool",
+    "fecha_registro": "2025-02-14"
+  },
+  {
+    "nombre": "Andres Rodriguez",
+    "correo": "andresr@gmail.com",
+    "ciudad": "Medellin",
+    "equipo_favorito": "Manchester City",
+    "fecha_registro": "2025-03-01"
+  },
+  {
+    "nombre": "Sofia Martinez",
+    "correo": "sofiam@empresa.com",
+    "ciudad": "Madrid",
+    "equipo_favorito": "Atletico de Madrid",
+    "fecha_registro": "2025-03-25"
+  },
+  {
+    "nombre": "Pedro Fernandez",
+    "correo": "pedrof@gmail.com",
+    "ciudad": "Buenos Aires",
+    "equipo_favorito": "Inter Miami",
+    "fecha_registro": "2025-04-05"
+  },
+  {
+    "nombre": "Laura Torres",
+    "correo": "lauratorres@gmail.com",
+    "ciudad": "Medellin",
+    "equipo_favorito": "Paris Saint-Germain",
+    "fecha_registro": "2025-04-20"
+  },
+  {
+    "nombre": "Mateo Hernandez",
+    "correo": "mateoh@outlook.com",
+    "ciudad": "Londres",
+    "equipo_favorito": "Manchester City",
+    "fecha_registro": "2025-05-02"
+  },
+  {
+    "nombre": "Valentina Ramirez",
+    "correo": "valenr@gmail.com",
+    "ciudad": "Barcelona",
+    "equipo_favorito": "FC Barcelona",
+    "fecha_registro": "2025-05-10"
+  },
+  {
+    "nombre": "Diego Suarez",
+    "correo": "diegos@gmail.com",
+    "ciudad": "Mexico",
+    "equipo_favorito": "Al-Nassr",
+    "fecha_registro": "2025-06-01"
+  }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "nombre": "Lionel Messi",
+        "posicion": "Delantero",
+        "equipo_actual": "Inter Miami",
+        "nacionalidad": "Argentina",
+        "edad": 37,
+        "valor_mercado": "15M"
+    },
+    {
+        "nombre": "Cristiano Ronaldo",
+        "posicion": "Delantero",
+        "equipo_actual": "Al-Nassr",
+        "nacionalidad": "Portugal",
+        "edad": 40,
+        "valor_mercado": "10M"
+    },
+    {
+        "nombre": "Kylian Mbappe",
+        "posicion": "Delantero",
+        "equipo_actual": "Real Madrid",
+        "nacionalidad": "Francia",
+        "edad": 26,
+        "valor_mercado": "180M"
+    },
+    {
+        "nombre": "Erling Haaland",
+        "posicion": "Delantero",
+        "equipo_actual": "Manchester City",
+        "nacionalidad": "Noruega",
+        "edad": 25,
+        "valor_mercado": "170M"
+    },
+    {
+        "nombre": "Kevin De Bruyne",
+        "posicion": "Centrocampista",
+        "equipo_actual": "Manchester City",
+        "nacionalidad": "Bélgica",
+        "edad": 34,
+        "valor_mercado": "60M"
+    },
+    {
+        "nombre": "Pedri Gonzalez",
+        "posicion": "Centrocampista",
+        "equipo_actual": "FC Barcelona",
+        "nacionalidad": "España",
+        "edad": 22,
+        "valor_mercado": "100M"
+    },
+    {
+        "nombre": "Virgil van Dijk",
+        "posicion": "Defensa",
+        "equipo_actual": "Liverpool",
+        "nacionalidad": "Países Bajos",
+        "edad": 34,
+        "valor_mercado": "35M"
+    },
+    {
+        "nombre": "Thibaut Courtois",
+        "posicion": "Portero",
+        "equipo_actual": "Real Madrid",
+        "nacionalidad": "Bélgica",
+        "edad": 33,
+        "valor_mercado": "25M"
+    },
+    {
+        "nombre": "Jude Bellingham",
+        "posicion": "Centrocampista",
+        "equipo_actual": "Real Madrid",
+        "nacionalidad": "Inglaterra",
+        "edad": 22,
+        "valor_mercado": "180M"
+    },
+    {
+        "nombre": "Vinicius Junior",
+        "posicion": "Delantero",
+        "equipo_actual": "Real Madrid",
+        "nacionalidad": "Brasil",
+        "edad": 25,
+        "valor_mercado": "150M"
+    }
+]

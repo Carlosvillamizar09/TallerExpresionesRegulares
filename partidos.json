@@ -1,0 +1,72 @@
+[
+  {
+    "equipo_local": "Real Madrid",
+    "equipo_visitante": "FC Barcelona",
+    "fecha": "2025-04-15",
+    "estadio": "Santiago Bernabeu",
+    "resultado": "2-1"
+  },
+  {
+    "equipo_local": "Manchester City",
+    "equipo_visitante": "Liverpool",
+    "fecha": "2025-05-03",
+    "estadio": "Etihad Stadium",
+    "resultado": "3-2"
+  },
+  {
+    "equipo_local": "Bayern Munich",
+    "equipo_visitante": "AC Milan",
+    "fecha": "2025-06-10",
+    "estadio": "Allianz Arena",
+    "resultado": "1-1"
+  },
+  {
+    "equipo_local": "Paris Saint-Germain",
+    "equipo_visitante": "Real Madrid",
+    "fecha": "2025-07-22",
+    "estadio": "Parc des Princes",
+    "resultado": "0-2"
+  },
+  {
+    "equipo_local": "Atletico de Madrid",
+    "equipo_visitante": "FC Barcelona",
+    "fecha": "2025-08-01",
+    "estadio": "Civitas Metropolitano",
+    "resultado": "1-3"
+  },
+  {
+    "equipo_local": "Al-Nassr",
+    "equipo_visitante": "Inter Miami",
+    "fecha": "2025-08-18",
+    "estadio": "KSU Stadium",
+    "resultado": "2-2"
+  },
+  {
+    "equipo_local": "Liverpool",
+    "equipo_visitante": "Bayern Munich",
+    "fecha": "2025-09-05",
+    "estadio": "Anfield",
+    "resultado": "2-0"
+  },
+  {
+    "equipo_local": "FC Barcelona",
+    "equipo_visitante": "Paris Saint-Germain",
+    "fecha": "2025-09-20",
+    "estadio": "Spotify Camp Nou",
+    "resultado": "1-1"
+  },
+  {
+    "equipo_local": "Manchester City",
+    "equipo_visitante": "Atletico de Madrid",
+    "fecha": "2025-10-12",
+    "estadio": "Etihad Stadium",
+    "resultado": "4-0"
+  },
+  {
+    "equipo_local": "Inter Miami",
+    "equipo_visitante": "Real Madrid",
+    "fecha": "2025-11-02",
+    "estadio": "DRV PNK Stadium",
+    "resultado": "1-5"
+  }
+]

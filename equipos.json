@@ -1,0 +1,72 @@
+[
+  {
+    "nombre": "Real Madrid",
+    "liga": "LaLiga",
+    "pais": "España",
+    "estadio": "Santiago Bernabeu",
+    "fundacion": 1902
+  },
+  {
+    "nombre": "FC Barcelona",
+    "liga": "LaLiga",
+    "pais": "España",
+    "estadio": "Spotify Camp Nou",
+    "fundacion": 1899
+  },
+  {
+    "nombre": "Manchester City",
+    "liga": "Premier League",
+    "pais": "Inglaterra",
+    "estadio": "Etihad Stadium",
+    "fundacion": 1880
+  },
+  {
+    "nombre": "Liverpool",
+    "liga": "Premier League",
+    "pais": "Inglaterra",
+    "estadio": "Anfield",
+    "fundacion": 1892
+  },
+  {
+    "nombre": "Bayern Munich",
+    "liga": "Bundesliga",
+    "pais": "Alemania",
+    "estadio": "Allianz Arena",
+    "fundacion": 1900
+  },
+  {
+    "nombre": "Paris Saint-Germain",
+    "liga": "Ligue 1",
+    "pais": "Francia",
+    "estadio": "Parc des Princes",
+    "fundacion": 1970
+  },
+  {
+    "nombre": "AC Milan",
+    "liga": "Serie A",
+    "pais": "Italia",
+    "estadio": "San Siro",
+    "fundacion": 1899
+  },
+  {
+    "nombre": "Atletico de Madrid",
+    "liga": "LaLiga",
+    "pais": "España",
+    "estadio": "Civitas Metropolitano",
+    "fundacion": 1903
+  },
+  {
+    "nombre": "Al-Nassr",
+    "liga": "Saudi Pro League",
+    "pais": "Arabia Saudita",
+    "estadio": "KSU Stadium",
+    "fundacion": 1955
+  },
+  {
+    "nombre": "Inter Miami",
+    "liga": "MLS",
+    "pais": "Estados Unidos",
+    "estadio": "DRV PNK Stadium",
+    "fundacion": 2018
+  }
+]

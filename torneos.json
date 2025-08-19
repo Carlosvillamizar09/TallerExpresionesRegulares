@@ -1,0 +1,62 @@
+[
+  {
+    "nombre": "Champions League",
+    "tipo": "Internacional",
+    "pais": "Europa",
+    "edicion": 2025
+  },
+  {
+    "nombre": "Europa League",
+    "tipo": "Internacional",
+    "pais": "Europa",
+    "edicion": 2025
+  },
+  {
+    "nombre": "Premier League",
+    "tipo": "Liga",
+    "pais": "Inglaterra",
+    "edicion": 2025
+  },
+  {
+    "nombre": "LaLiga",
+    "tipo": "Liga",
+    "pais": "Espana",
+    "edicion": 2025
+  },
+  {
+    "nombre": "Bundesliga",
+    "tipo": "Liga",
+    "pais": "Alemania",
+    "edicion": 2025
+  },
+  {
+    "nombre": "Serie A",
+    "tipo": "Liga",
+    "pais": "Italia",
+    "edicion": 2025
+  },
+  {
+    "nombre": "Ligue 1",
+    "tipo": "Liga",
+    "pais": "Francia",
+    "edicion": 2025
+  },
+  {
+    "nombre": "Copa America",
+    "tipo": "Internacional",
+    "pais": "Sudamerica",
+    "edicion": 2024
+  },
+  {
+    "nombre": "Mundial de Clubes",
+    "tipo": "Internacional",
+    "pais": "Global",
+    "edicion": 2025
+  },
+  {
+    "nombre": "MLS",
+    "tipo": "Liga",
+    "pais": "Estados Unidos",
+    "edicion": 2025
+  }
+]
